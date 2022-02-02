@@ -357,3 +357,4 @@ tools/build/releases/*
 
 ## Docker configuration
 install.lock
+config.bat
